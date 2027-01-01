@@ -15,6 +15,9 @@
     <PackageIcon>logo.png</PackageIcon>
   </PropertyGroup>
   <ItemGroup>
+    <InternalsVisibleTo Include="PragmaticSegmenterNet.Tests.Unit" />
+  </ItemGroup>
+  <ItemGroup>
     <None Include="..\logo.png" Pack="true" PackagePath="\" />
   </ItemGroup>
 
